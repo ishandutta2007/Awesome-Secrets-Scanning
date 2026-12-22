@@ -110,6 +110,9 @@ Accidentally committing credentials to source control is one of the most critica
 - **[secret-bridge](https://github.com/duo-labs/secret-bridge)** [![GitHub stars](https://img.shields.io/github/stars/duo-labs/secret-bridge?style=social&color=white)](https://github.com/duo-labs/secret-bridge/stargazers)  
   ⚡ *Duo Labs tool for monitoring Git repositories and detecting credentials before they reach public visibility.* **BSD-3-Clause**
 
+- **[Soloknuckle](https://github.com/z99wE/soloknuckle)** [![GitHub stars](https://img.shields.io/github/stars/z99wE/soloknuckle?style=social&color=white)](https://github.com/z99wE/soloknuckle/stargazers)  
+  ⚡ *Local CLI/MCP pre-commit gate that scans staged diffs for leaked secrets, risky patterns, and missing quality gates before push.* **MIT**
+
 ---
 
 ## 💡 Strategy & Best Practices
