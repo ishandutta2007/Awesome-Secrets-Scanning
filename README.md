@@ -1,4 +1,4 @@
-# 🛡️ Awesome Secrets Scanning 🔑
+ # 🛡️ Awesome Secrets Scanning 🔑 
 
 <div align="center">
 
@@ -111,6 +111,9 @@ Accidentally committing credentials to source control is one of the most critica
   ⚡ *Duo Labs tool for monitoring Git repositories and detecting credentials before they reach public visibility.* **BSD-3-Clause**
 
 ---
+
+  - **[bloodwall](https://github.com/yanstd888/bloodwall)** ![GitHub stars](https://img.shields.io/github/stars/yanstd888/bloodwall?style=social)
+  ⚡ *Local agent firewall redacting secrets in coding-agent tool output and guarding credential paths via hooks, with MCP/skill scanning and hash pins.* **MIT**
 
 ## 💡 Strategy & Best Practices
 
