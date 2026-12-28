@@ -1,4 +1,4 @@
- # 🛡️ Awesome Secrets Scanning 🔑
+ # 🛡️ Awesome Secrets Scanning 
 
 <div align="center">
 
@@ -112,7 +112,10 @@ Accidentally committing credentials to source control is one of the most critica
 
 ---
 
-## 💡 Strategy & Best Practices
+- **[bloodwall](https://github.com/yanstd888/bloodwall)** ![GitHub stars](https://img.shields.io/github/stars/yanstd888/bloodwall?style=social)
+  ⚡ *Local agent firewall redacting secrets in coding-agent tool output and guarding credential paths via hooks, with MCP/skill scanning and hash pins.* **MIT**
+
+##💡 Strategy & Best Practices
 
 1. **Pre-Commit Push Protection:** Use **Gitleaks** or **ggshield** in pre-commit hooks to block secrets before commits enter version control.
 2. **CI/CD Security Gates:** Integrate **TruffleHog**, **Trivy**, or **Semgrep** in pull requests to fail builds when hardcoded keys are introduced.
