@@ -1,4 +1,4 @@
-# 🛡️ Awesome Secrets Scanning 🔑
+ # 🛡️ Awesome Secrets Scanning 🔑
 
 <div align="center">
 
